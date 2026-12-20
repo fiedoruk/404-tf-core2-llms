@@ -4,5 +4,5 @@ part-ac
 part-ad
 part-ae
 part-af
-version:0.9.5
-sha256:9c31004f6b3c39a1bd905609511ddefa0544e033bd92ce0d21cf9cf83356e5cb
+version:0.9.6
+sha256:931e3ae581e9623715c23d5a0b73f93ef4bcaf07a99b6bb6a8a34af75f3ac784
