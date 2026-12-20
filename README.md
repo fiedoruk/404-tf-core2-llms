@@ -8,7 +8,7 @@
 > Piszę do AI „aktualizuj" — i kostka na biurku sama pobiera nowy firmware.
 > Cała aplikacja powstała w rozmowie, bez otwierania IDE.
 
-![version](https://img.shields.io/badge/wersja-0.9.4-blue) ![platform](https://img.shields.io/badge/platforma-M5Stack%20Core2-orange) ![screen](https://img.shields.io/badge/ekran-320%C3%97240-green)
+![version](https://img.shields.io/badge/wersja-0.9.5-blue) ![platform](https://img.shields.io/badge/platforma-M5Stack%20Core2-orange) ![screen](https://img.shields.io/badge/ekran-320%C3%97240-green)
 
 Więcej projektów autora: **[404.tf](https://404.tf)**
 
@@ -33,9 +33,12 @@ Więcej projektów autora: **[404.tf](https://404.tf)**
 Auto-aktualizacja domyślnie wyłączona — włączasz ją świadomie w panelu.
 Kostka weryfikuje SHA256 wydania z tego repo i instaluje je sama.
 
-SHA256 firmware 0.9.4: `b4305541483c6657a02d2d59848f8fd8a9afa8f7dfe447bccf9eb204ba374eb1`
+SHA256 firmware 0.9.5: `9c31004f6b3c39a1bd905609511ddefa0544e033bd92ce0d21cf9cf83356e5cb`
 
 ## Changelog
+
+### 0.9.5 — 2026-12-20
+Zakładka Energia i Pomodoro, czujniki Core2.
 
 ### 0.9.4 — 2026-12-20
 Panel smartfonowy: status, szybkie ustawienia, rozłącz konta, 404.tf.
