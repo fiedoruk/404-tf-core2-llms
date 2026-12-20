@@ -5,50 +5,71 @@
 **Kostka, która pokazuje limity Codex / Claude Code / Gemini na cały ekran.**
 **Powstała w 100% zdalnie w Muse — od pomysłu, przez kod i GUI, po wydania i aktualizacje OTA zarządzane z rozmowy.**
 
-![version](https://img.shields.io/badge/wersja-0.7.0-blue) ![platform](https://img.shields.io/badge/platforma-M5Stack%20Core2-orange) ![screen](https://img.shields.io/badge/ekran-320%C3%97240-green)
+![version](https://img.shields.io/badge/wersja-0.9.2-blue) ![platform](https://img.shields.io/badge/platforma-M5Stack%20Core2-orange) ![screen](https://img.shields.io/badge/ekran-320%C3%97240-green)
 
 </div>
 
 ## Co pokazuje
 
-- Trzy kolumny kostek na cały ekran: zużycie okna 5H i pas 7D dla każdego konta
-- Plan, % zostało, reset 5H i 7D, czerwień przy limicie
-- Ekrany: przegląd, provider, ciekawostki, Zapytaj AI (LLM), ustawienia
-- Konfiguracja dla każdego: QR → panel → 3 kroki; połączenie abonamentu Codex/Claude jednym przyciskiem
+- Trzy kolumny kostek na cały ekran: ciaśniejsze okno 5H/7D jako hero, drugie okno obok
+- Plan, % zostało, wiek danych, reset obu okien, sortowanie kont od najciaśniejszego
+- Ekrany: przegląd, provider, ciekawostki, Zapytaj AI, Bezpieczeństwo, About, ustawienia
+- Dotyk: swipe i przewijanie; obrót kostki = następny ekran; tryb ambient i auto-dim
+- Konfiguracja dla każdego: QR → panel → 3 kroki; połączenie abonamentu Codex/Claude przyciskiem
 
 ## Instalacja (raz)
 
 1. Wgraj firmware merged (offset 0x0) przez WebSerial, np. esp32ai.me/install, albo esptool.
-2. Połącz telefon z WiFi kostki (QR na ekranie ustawień), wybierz domowe WiFi w panelu.
-3. Połącz abonament albo wybierz tryb demo/feed.
+2. Połącz telefon z WiFi kostki (QR i losowe hasło na ekranie), wybierz domowe WiFi w panelu.
+3. Ustaw hasło panelu, połącz abonament albo wybierz tryb demo/feed.
 
 ## Aktualizacje
 
-Kostka sama sprawdza to repo przy starcie i co 6 godzin. Nowsza wersja
-w `version.txt` = automatyczne pobranie części firmware wg `manifest.txt`,
-instalacja i restart. Błąd aktualizacji = stara wersja działa dalej.
+Auto-aktualizacja jest domyślnie wyłączona — włączasz ją świadomie w panelu.
+Kostka sprawdza to repo, weryfikuje SHA256 wydania i instaluje je sama.
+Błąd aktualizacji = stara wersja działa dalej.
 
 ## Pliki wydania
 
 | Plik | Opis |
 |---|---|
 | `version.txt` | bieżąca wersja firmware |
-| `manifest.txt` | lista części firmware |
+| `manifest.txt` | lista części, wersja i SHA256 |
 | `part-*` | firmware aplikacji w częściach base64 (do OTA) |
 
-SHA256 firmware 0.7.0: `fa4be3399db6ec7322ac01a025c51d58bae3c999f88ab65b2bfb9a145eb20869`
+SHA256 firmware 0.9.2: `fc1cf7a10350752729cfe21714ee0d12dc58990736039fd947fc54ce5a6751af`
 
-Kod źródłowy i warsztat projektu są w prywatnym repo autora.
+Kod źródłowy, warsztat i materiały marketingowe są w prywatnym repo autora.
 
 ## Changelog
 
-### 0.7.0 — 2026-12-20
-- Auto-OTA z tego repo: kostka sama pobiera i instaluje nowe wersje
-- GUI filozofii kostki na wszystkich ekranach
-- Połączenie abonamentu Codex/Claude jednym przyciskiem (OAuth)
-- Zapytaj AI na kostce, panel konfiguracji w 3 krokach
+### 0.9.2 — 2026-12-20
+Hero ciaśniejszego okna, sortowanie kont, wiek danych, tryb ambient,
+auto-dim, reconnect WiFi z powrotem AP.
 
-### Zasoby
+### 0.9.1 — 2026-12-20
+Skan bezpieczeństwa: przypięte CA w OTA, obowiązkowy SHA256,
+losowe hasło AP, obowiązkowe hasło panelu, reset fabryczny,
+auto-OTA domyślnie wyłączona, poprawki UX nowicjusza.
+
+### 0.9.0 — 2026-12-20
+Pełny dotyk i przewijanie, obrót IMU, ekrany About i Bezpieczeństwo.
+
+### 0.8.0 — 2026-12-20
+QC kodu i wydajności ESP32, materiały marketingowe w warsztacie.
+
+### 0.7.0 — 2026-12-20
+Auto-OTA z tego repo, GUI filozofii kostki, połączenie abonamentu
+przyciskiem, Zapytaj AI, panel konfiguracji w 3 krokach.
+
+## Zasoby
+
 Cała aplikacja powstała zdalnie w Muse. Zużycie limitu Muse na dzień
-wydania 0.7.0: 5% darmowego limitu tygodniowego (wraz z pozostałą pracą
-od 2026-12-08). Muse raportuje zużycie procentem limitu, nie liczbą tokenów.
+wydania 0.7.0: 5% darmowego limitu tygodniowego. Muse raportuje zużycie
+procentem limitu, nie liczbą tokenów.
+
+## Status
+
+Projekt testowy, nie usługa publiczna. Firmware nie był jeszcze testowany
+na fizycznej kostce przez autora wydania — pierwsze wgranie i test na
+sprzęcie są po stronie użytkownika.
