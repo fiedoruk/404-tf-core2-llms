@@ -75,3 +75,77 @@ albo [404.tf](https://404.tf).
 Projekt testowy, nie usługa publiczna. Firmware bez testu na fizycznej
 kostce po stronie wydania — pierwsze wgranie jest po stronie użytkownika.
 Kod, warsztat i materiały marketingowe w prywatnym repo autora.
+
+---
+
+# 🧊 Kiara AI Limits — M5Stack Core2 (EN)
+
+**A desk cube that shows your Codex / Claude Code / Gemini limits on the whole screen.**
+**Built 100% remotely in Muse — from idea, code and GUI to releases and OTA updates managed from a chat.**
+
+> I write "update" to an AI — and the cube on my desk downloads new firmware by itself.
+> The whole app was created in a conversation, without opening an IDE.
+
+More projects by the author: **[404.tf](https://404.tf)**
+
+## What it shows
+
+- Three columns of cubes filling the screen: the tighter 5H/7D window as hero
+- Plan, % remaining, data age, resets, accounts sorted by tightness
+- Screens: overview, provider, facts, Ask AI, Security, About, settings, Energy, Pomodoro
+- Touch and scrolling, rotate the cube for the next screen, ambient mode, auto-dim
+- Smartphone panel over the cube's WiFi, 3-step setup, one-button Codex/Claude connect
+
+## Install (once)
+
+1. Flash the merged firmware (offset 0x0) via WebSerial, e.g. esp32ai.me/install.
+2. Join the cube WiFi (QR and random password on screen), pick your home WiFi.
+3. Set a panel password, connect Codex/Claude or use demo mode.
+
+## Updates
+
+Auto-update is off by default — you enable it consciously in the panel.
+The cube verifies the SHA256 of each release from this repo and installs it itself.
+
+SHA256 firmware 0.9.5: `9c31004f6b3c39a1bd905609511ddefa0544e033bd92ce0d21cf9cf83356e5cb`
+
+## Changelog
+
+### 0.9.5 — 2026-12-20
+Energy tab and Pomodoro, Core2 sensors.
+
+### 0.9.4 — 2026-12-20
+Smartphone panel: status, quick settings, disconnect accounts, 404.tf.
+
+### 0.9.3 — 2026-12-20
+Configuration simplifications after an audit of every step and endpoint.
+
+### 0.9.2 — 2026-12-20
+Tighter-window hero, ambient mode, auto-dim, WiFi reconnect.
+
+### 0.9.1 — 2026-12-20
+Security scan, auto-OTA off by default, novice UX.
+
+### 0.9.0 — 2026-12-20
+Full touch, IMU rotation, About and Security screens.
+
+### 0.8.0 / 0.7.0 — 2026-12-20
+Code and ESP32 performance QC; auto-OTA, cube-philosophy GUI, Ask AI.
+
+## Muse resources
+
+The whole app was built remotely in Muse. Free weekly Muse limit usage:
+5% at the 0.7.0 release, 10% on the afternoon of 2026-12-20 after further
+releases, scans and agent evaluations. Muse reports usage as a percentage
+of the allowance, not a token count.
+
+## Share
+
+Know someone burning Codex/Claude/Gemini limits? Send them this repo
+or [404.tf](https://404.tf).
+
+## Status
+
+Experimental project, not a public service. Firmware not yet tested on a
+physical cube by the release author — first flashing is up to the user.
+Source, workshop and marketing materials live in the author's private repo.
