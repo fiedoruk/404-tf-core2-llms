@@ -5,6 +5,9 @@
 **Kostka, która pokazuje limity Codex / Claude Code / Gemini na cały ekran.**
 **Powstała w 100% zdalnie w Muse — od pomysłu, przez kod i GUI, po wydania i aktualizacje OTA zarządzane z rozmowy.**
 
+> Piszę do AI „aktualizuj" — i kostka na biurku sama pobiera nowy firmware.
+> Cała aplikacja powstała w rozmowie, bez otwierania IDE.
+
 ![version](https://img.shields.io/badge/wersja-0.9.2-blue) ![platform](https://img.shields.io/badge/platforma-M5Stack%20Core2-orange) ![screen](https://img.shields.io/badge/ekran-320%C3%97240-green)
 
 </div>
@@ -67,6 +70,12 @@ przyciskiem, Zapytaj AI, panel konfiguracji w 3 krokach.
 Cała aplikacja powstała zdalnie w Muse. Zużycie limitu Muse na dzień
 wydania 0.7.0: 5% darmowego limitu tygodniowego. Muse raportuje zużycie
 procentem limitu, nie liczbą tokenów.
+
+## Udostępnij
+
+Znasz kogoś, kto pali limity Codex/Claude/Gemini i sprawdza je w trzech
+panelach? Wyślij mu to repo. Kostka pokazuje wszystko jednym rzutem oka,
+a aktualizuje się sama z tego repo.
 
 ## Status
 
