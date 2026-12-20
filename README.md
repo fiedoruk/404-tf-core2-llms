@@ -8,7 +8,7 @@
 > Piszę do AI „aktualizuj" — i kostka na biurku sama pobiera nowy firmware.
 > Cała aplikacja powstała w rozmowie, bez otwierania IDE.
 
-![version](https://img.shields.io/badge/wersja-0.9.5-blue) ![platform](https://img.shields.io/badge/platforma-M5Stack%20Core2-orange) ![screen](https://img.shields.io/badge/ekran-320%C3%97240-green)
+![version](https://img.shields.io/badge/wersja-0.9.6-blue) ![platform](https://img.shields.io/badge/platforma-M5Stack%20Core2-orange) ![screen](https://img.shields.io/badge/ekran-320%C3%97240-green)
 
 Więcej projektów autora: **[404.tf](https://404.tf)**
 
@@ -33,9 +33,12 @@ Więcej projektów autora: **[404.tf](https://404.tf)**
 Auto-aktualizacja domyślnie wyłączona — włączasz ją świadomie w panelu.
 Kostka weryfikuje SHA256 wydania z tego repo i instaluje je sama.
 
-SHA256 firmware 0.9.5: `9c31004f6b3c39a1bd905609511ddefa0544e033bd92ce0d21cf9cf83356e5cb`
+SHA256 firmware 0.9.6: `931e3ae581e9623715c23d5a0b73f93ef4bcaf07a99b6bb6a8a34af75f3ac784`
 
 ## Changelog
+
+### 0.9.6 — 2026-12-20
+Wybór języka PL/EN przy konfiguracji.
 
 ### 0.9.5 — 2026-12-20
 Zakładka Energia i Pomodoro, czujniki Core2.
@@ -107,9 +110,12 @@ More projects by the author: **[404.tf](https://404.tf)**
 Auto-update is off by default — you enable it consciously in the panel.
 The cube verifies the SHA256 of each release from this repo and installs it itself.
 
-SHA256 firmware 0.9.5: `9c31004f6b3c39a1bd905609511ddefa0544e033bd92ce0d21cf9cf83356e5cb`
+SHA256 firmware 0.9.6: `931e3ae581e9623715c23d5a0b73f93ef4bcaf07a99b6bb6a8a34af75f3ac784`
 
 ## Changelog
+
+### 0.9.6 — 2026-12-20
+PL/EN language choice at setup.
 
 ### 0.9.5 — 2026-12-20
 Energy tab and Pomodoro, Core2 sensors.
