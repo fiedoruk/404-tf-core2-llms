@@ -8,7 +8,7 @@
 > Piszę do AI „aktualizuj" — i kostka na biurku sama pobiera nowy firmware.
 > Cała aplikacja powstała w rozmowie, bez otwierania IDE.
 
-![version](https://img.shields.io/badge/wersja-0.9.6-blue) ![platform](https://img.shields.io/badge/platforma-M5Stack%20Core2-orange) ![screen](https://img.shields.io/badge/ekran-320%C3%97240-green)
+![version](https://img.shields.io/badge/wersja-0.9.7-blue) ![platform](https://img.shields.io/badge/platforma-M5Stack%20Core2-orange) ![screen](https://img.shields.io/badge/ekran-320%C3%97240-green)
 
 Więcej projektów autora: **[404.tf](https://404.tf)**
 
@@ -33,9 +33,12 @@ Więcej projektów autora: **[404.tf](https://404.tf)**
 Auto-aktualizacja domyślnie wyłączona — włączasz ją świadomie w panelu.
 Kostka weryfikuje SHA256 wydania z tego repo i instaluje je sama.
 
-SHA256 firmware 0.9.6: `931e3ae581e9623715c23d5a0b73f93ef4bcaf07a99b6bb6a8a34af75f3ac784`
+SHA256 firmware 0.9.7: `85cb3e3849dee17682ab587ef2494d347d01ac877e43e7cc74ba0e2ebad2ebf2`
 
 ## Changelog
+
+### 0.9.7 — 2026-12-20
+Poprawka po teście fizycznym: rotacja, QR, nawigacja.
 
 ### 0.9.6 — 2026-12-20
 Wybór języka PL/EN przy konfiguracji.
@@ -75,8 +78,7 @@ albo [404.tf](https://404.tf).
 
 ## Status
 
-Projekt testowy, nie usługa publiczna. Firmware bez testu na fizycznej
-kostce po stronie wydania — pierwsze wgranie jest po stronie użytkownika.
+Projekt testowy, nie usługa publiczna. Pierwszy test fizyczny 2026-12-20: kostka działa, poprawki w 0.9.7.
 Kod, warsztat i materiały marketingowe w prywatnym repo autora.
 
 ---
@@ -110,9 +112,12 @@ More projects by the author: **[404.tf](https://404.tf)**
 Auto-update is off by default — you enable it consciously in the panel.
 The cube verifies the SHA256 of each release from this repo and installs it itself.
 
-SHA256 firmware 0.9.6: `931e3ae581e9623715c23d5a0b73f93ef4bcaf07a99b6bb6a8a34af75f3ac784`
+SHA256 firmware 0.9.7: `85cb3e3849dee17682ab587ef2494d347d01ac877e43e7cc74ba0e2ebad2ebf2`
 
 ## Changelog
+
+### 0.9.7 — 2026-12-20
+Fix after physical test: rotation, QR, navigation.
 
 ### 0.9.6 — 2026-12-20
 PL/EN language choice at setup.
@@ -152,6 +157,5 @@ or [404.tf](https://404.tf).
 
 ## Status
 
-Experimental project, not a public service. Firmware not yet tested on a
-physical cube by the release author — first flashing is up to the user.
+Experimental project, not a public service. First physical test 2026-12-20: cube works, fixes in 0.9.7.
 Source, workshop and marketing materials live in the author's private repo.
